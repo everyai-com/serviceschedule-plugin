@@ -1,0 +1,14 @@
+{
+  "name": "serviceschedule",
+  "description": "ServiceSchedule: Car maintenance due and costs.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "serviceschedule",
+      "source": "./",
+      "description": "Car maintenance due and costs: due services, service cost estimate, service timeline, seasonal checklist."
+    }
+  ]
+}

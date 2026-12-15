@@ -1,0 +1,27 @@
+{
+  "name": "serviceschedule",
+  "version": "1.0.0",
+  "description": "Car maintenance due and costs: due services, service cost estimate, service timeline, seasonal checklist.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://service-schedule.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/serviceschedule-plugin",
+  "license": "MIT",
+  "keywords": [
+    "checklist",
+    "cost",
+    "estimate",
+    "seasonal",
+    "service",
+    "services",
+    "timeline",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "ServiceSchedule",
+  "documentationUrl": "https://service-schedule.magicteams.ai/",
+  "supportUrl": "https://service-schedule.magicteams.ai/support",
+  "privacyPolicyUrl": "https://service-schedule.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://service-schedule.magicteams.ai/terms"
+}

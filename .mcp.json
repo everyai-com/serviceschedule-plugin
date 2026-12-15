@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "serviceschedule": {
+      "type": "http",
+      "url": "https://service-schedule.magicteams.ai/mcp"
+    }
+  }
+}
