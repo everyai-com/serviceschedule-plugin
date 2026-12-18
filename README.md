@@ -4,14 +4,8 @@ Car maintenance due and costs. A Claude plugin by Magicteams AI that connects th
 
 Tools: Due services, Service cost estimate, Service timeline, Seasonal checklist.
 
-- Website: https://service-schedule.magicteams.ai/
-- Privacy: https://service-schedule.magicteams.ai/privacy
-- Terms: https://service-schedule.magicteams.ai/terms
-- Support: https://service-schedule.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/serviceschedule-plugin
-/plugin install serviceschedule@serviceschedule
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

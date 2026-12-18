@@ -1,6 +1,6 @@
 {
   "name": "serviceschedule",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Car maintenance due and costs: due services, service cost estimate, service timeline, seasonal checklist.",
   "author": {
     "name": "Magicteams AI"
